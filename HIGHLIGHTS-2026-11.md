@@ -4,6 +4,10 @@ A reverse-chronological log of significant engineering accomplishments for Novem
 
 ---
 
+## 2026-11-30: Audited Lab CLI Docs and Shipped v0.1.6 - [succulent-cli](https://github.com/sebrandon1/succulent-cli)
+
+Restored accuracy in the lab provisioning CLI's reference docs: verified every command, flag, config key and link against source, corrected a misleading password-config entry, and shipped v0.1.6 — reducing operator confusion in the ZTP lab workflow. [PR #233](https://github.com/sebrandon1/succulent-cli/pull/233) [v0.1.6](https://github.com/sebrandon1/succulent-cli/releases/tag/v0.1.6)
+
 ## 2026-11-30: Standardized Org Linter Version - [certsuite](https://github.com/redhat-best-practices-for-k8s/certsuite)
 
 Eliminated stale-tooling drift across the certification suite: audited every active repository, then moved the last two golangci-lint pins from v2.0.1/v2.1.6 to the latest v2.15.0 release, keeping local lint and CI consistent. [PR #4040](https://github.com/redhat-best-practices-for-k8s/certsuite/pull/4040) [PR #401](https://github.com/redhat-best-practices-for-k8s/privileged-daemonset/pull/401) [CNFCERT-1545](https://redhat.atlassian.net/browse/CNFCERT-1545)
