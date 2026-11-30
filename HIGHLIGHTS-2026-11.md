@@ -4,6 +4,10 @@ A reverse-chronological log of significant engineering accomplishments for Novem
 
 ---
 
+## 2026-11-30: Standardized Org Linter Version - [certsuite](https://github.com/redhat-best-practices-for-k8s/certsuite)
+
+Eliminated stale-tooling drift across the certification suite: audited every active repository, then moved the last two golangci-lint pins from v2.0.1/v2.1.6 to the latest v2.15.0 release, keeping local lint and CI consistent. [PR #4040](https://github.com/redhat-best-practices-for-k8s/certsuite/pull/4040) [PR #401](https://github.com/redhat-best-practices-for-k8s/privileged-daemonset/pull/401) [CNFCERT-1545](https://redhat.atlassian.net/browse/CNFCERT-1545)
+
 ## 2026-11-30: Removed Toolchain Drift - [oran-o2ims](https://github.com/openshift-kni/oran-o2ims)
 
 Eliminated silent CI drift by refreshing eight stale build-tool pins and the vulnerability scanner, catching a Go-version incompatibility before merge. Every lint, codegen, bundle, kustomize and test path was validated locally, including a Linux container matching CI. [PR #5575](https://github.com/openshift-kni/oran-o2ims/pull/5575) [CNF-30597](https://redhat.atlassian.net/browse/CNF-30597)
