@@ -4,6 +4,10 @@ A reverse-chronological log of significant engineering accomplishments for Novem
 
 ---
 
+## 2026-11-30: Removed Toolchain Drift - [oran-o2ims](https://github.com/openshift-kni/oran-o2ims)
+
+Eliminated silent CI drift by refreshing eight stale build-tool pins and the vulnerability scanner, catching a Go-version incompatibility before merge. Every lint, codegen, bundle, kustomize and test path was validated locally, including a Linux container matching CI. [PR #5575](https://github.com/openshift-kni/oran-o2ims/pull/5575) [CNF-30597](https://redhat.atlassian.net/browse/CNF-30597)
+
 ## 2026-11-25: Automated vSNO Resource Cleanup - [vsno](https://github.com/sebrandon1/vsno)
 
 Reduced orphaned storage and stale lab state: a vSNO's Service, disks and DNS entries now clean up with its VM, and a new `vsno reconcile` command repairs leaks unattended from cron. Verified end to end on a live OpenShift cluster (install, teardown, reclamation). [PR #165](https://github.com/sebrandon1/vsno/pull/165)
