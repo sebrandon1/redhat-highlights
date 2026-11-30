@@ -4,6 +4,10 @@ A reverse-chronological log of significant engineering accomplishments for Novem
 
 ---
 
+## 2026-11-30: Enabled arm64 and cleared vSNO backlog - [vsno](https://github.com/sebrandon1/vsno)
+
+Unblocked arm64 hosts that previously resolved and built the wrong payloads, closed all six open issues with seven merged PRs, and shipped v0.2.1 — 1171 tests passing, with the requirements now documented. [PR #172](https://github.com/sebrandon1/vsno/pull/172) [PR #173](https://github.com/sebrandon1/vsno/pull/173) [v0.2.1](https://github.com/sebrandon1/vsno/releases/tag/v0.2.1)
+
 ## 2026-11-30: Audited Lab CLI Docs and Shipped v0.1.6 - [succulent-cli](https://github.com/sebrandon1/succulent-cli)
 
 Restored accuracy in the lab provisioning CLI's reference docs: verified every command, flag, config key and link against source, corrected a misleading password-config entry, and shipped v0.1.6 — reducing operator confusion in the ZTP lab workflow. [PR #233](https://github.com/sebrandon1/succulent-cli/pull/233) [v0.1.6](https://github.com/sebrandon1/succulent-cli/releases/tag/v0.1.6)
