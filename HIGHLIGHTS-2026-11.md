@@ -4,6 +4,10 @@ A reverse-chronological log of significant engineering accomplishments for Novem
 
 ---
 
+## 2026-11-30: Validated HTTP01 Proxy Release - [cert-manager-operator](https://github.com/openshift/cert-manager-operator)
+
+Proved the newly shipped v1.21.0 lets bare-metal clusters obtain API server certificates through ACME HTTP-01 challenges, issuing a real certificate end to end on a lab cluster. Updated three telco reference-design documents with the correct Technology Preview enablement steps. [CNF-18992](https://redhat.atlassian.net/browse/CNF-18992) [RDS !192](https://gitlab.cee.redhat.com/reference-configurations/reference-design-specifications/-/merge_requests/192) [RDS !198](https://gitlab.cee.redhat.com/reference-configurations/reference-design-specifications/-/merge_requests/198)
+
 ## 2026-11-30: Refreshed Stale Build Tooling - [recert](https://github.com/rh-ecosystem-edge/recert)
 
 Closed a silent tooling-drift gap in a security-critical code-rewrite tool: the pinned yamllint, yq and e2e etcd versions — untouched since 2025 and updated by no automation — are now current, each verified equivalent before landing (identical lint scope, byte-identical YAML output, 37/37 integration tests). [PR #2433](https://github.com/rh-ecosystem-edge/recert/pull/2433) [CNF-30599](https://redhat.atlassian.net/browse/CNF-30599)
