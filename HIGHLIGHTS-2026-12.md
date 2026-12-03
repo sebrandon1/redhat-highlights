@@ -4,6 +4,10 @@ A reverse-chronological log of significant engineering accomplishments for Decem
 
 ---
 
+## 2026-12-03: Setup Failures Eliminated in Documentation - [go-dci](https://github.com/sebrandon1/go-dci)
+
+Eliminated documentation drift that would have broken first-time setup: corrected the config file location and credential keys, documented the new streaming and retry APIs, and refreshed all 47 command flag listings. Shipped go-dci v1.1.4 after 13/13 checks passed. [PR #311](https://github.com/sebrandon1/go-dci/pull/311) [v1.1.4](https://github.com/sebrandon1/go-dci/releases/tag/v1.1.4)
+
 ## 2026-12-03: Post-Quantum Guard Ships in Release - [imagecertinfo-operator](https://github.com/sebrandon1/imagecertinfo-operator)
 
 Released imagecertinfo-operator v0.2.29 with GitHub Container Registry enrichment, automatic credential rotation, and a regression guard that keeps post-quantum Transport Layer Security (TLS) enabled. The release covers 34 pull requests closing six reliability and security gaps, with a signed multi-architecture image. [PR #306](https://github.com/sebrandon1/imagecertinfo-operator/pull/306) [v0.2.29](https://github.com/sebrandon1/imagecertinfo-operator/releases/tag/v0.2.29) [CNF-30682](https://redhat.atlassian.net/browse/CNF-30682)
