@@ -4,6 +4,10 @@ A reverse-chronological log of significant engineering accomplishments for Decem
 
 ---
 
+## 2026-12-03: Upstream TLS Validation Restored - [cluster-network-addons-operator](https://github.com/kubevirt/cluster-network-addons-operator)
+
+Restored the upstream KubeVirt networking test that verifies every network add-on endpoint is Transport Layer Security (TLS) compliant and post-quantum ready. Diagnosed a test-comparison defect triggered by newer operator status fields; all 12 continuous-integration jobs now pass, and TLS compliance operator v1.2.2 is adopted upstream. [PR #3010](https://github.com/kubevirt/cluster-network-addons-operator/pull/3010)
+
 ## 2026-12-02: Restored YAML Validation Gate - [oran-o2ims](https://github.com/openshift-kni/oran-o2ims)
 
 Closed a blind spot in the O-Cloud manager's CI: its YAML linter silently checked 4 of 50 manifest files, letting malformed manifests pass. Fixed the scope and corrected 73 violations across 39 files, so bad YAML now fails CI. [PR #5606](https://github.com/openshift-kni/oran-o2ims/pull/5606) [CNF-30651](https://redhat.atlassian.net/browse/CNF-30651)
