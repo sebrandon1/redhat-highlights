@@ -4,6 +4,10 @@ A reverse-chronological log of significant engineering accomplishments for Decem
 
 ---
 
+## 2026-12-03: Post-Quantum Guard Ships in Release - [imagecertinfo-operator](https://github.com/sebrandon1/imagecertinfo-operator)
+
+Released imagecertinfo-operator v0.2.29 with GitHub Container Registry enrichment, automatic credential rotation, and a regression guard that keeps post-quantum Transport Layer Security (TLS) enabled. The release covers 34 pull requests closing six reliability and security gaps, with a signed multi-architecture image. [PR #306](https://github.com/sebrandon1/imagecertinfo-operator/pull/306) [v0.2.29](https://github.com/sebrandon1/imagecertinfo-operator/releases/tag/v0.2.29) [CNF-30682](https://redhat.atlassian.net/browse/CNF-30682)
+
 ## 2026-12-03: Post-Quantum Scanning Across Ten Languages - [tls-config-lint](https://github.com/sebrandon1/tls-config-lint)
 
 Eliminated a post-quantum cryptography (PQC) blind spot in the TLS configuration linter: detection expanded from 4 to 10 languages and 112 to 128 checks, adding ML-KEM-1024 and ML-DSA/SLH-DSA coverage. Shipped v1.3.0. [PR #136](https://github.com/sebrandon1/tls-config-lint/pull/136) [v1.3.0](https://github.com/sebrandon1/tls-config-lint/releases/tag/v1.3.0) [CNF-30683](https://redhat.atlassian.net/browse/CNF-30683)
