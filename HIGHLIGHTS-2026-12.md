@@ -4,6 +4,10 @@ A reverse-chronological log of significant engineering accomplishments for Decem
 
 ---
 
+## 2026-12-03: Post-Quantum Scanning Across Ten Languages - [tls-config-lint](https://github.com/sebrandon1/tls-config-lint)
+
+Eliminated a post-quantum cryptography (PQC) blind spot in the TLS configuration linter: detection expanded from 4 to 10 languages and 112 to 128 checks, adding ML-KEM-1024 and ML-DSA/SLH-DSA coverage. Shipped v1.3.0. [PR #136](https://github.com/sebrandon1/tls-config-lint/pull/136) [v1.3.0](https://github.com/sebrandon1/tls-config-lint/releases/tag/v1.3.0) [CNF-30683](https://redhat.atlassian.net/browse/CNF-30683)
+
 ## 2026-12-03: Fewer False CI Failures and Clearer Runner Errors - [quick-ocp](https://github.com/palmsoftware/quick-ocp)
 
 Reduced false nightly failures and made the OpenShift Local GitHub Action easier to adopt: transient mirror errors now retry with status-aware warnings, unsupported runner errors name the fix, and a 342-line README became five focused guides. Shipped v1.1.2. [PR #235](https://github.com/palmsoftware/quick-ocp/pull/235) [PR #236](https://github.com/palmsoftware/quick-ocp/pull/236) [PR #237](https://github.com/palmsoftware/quick-ocp/pull/237) [v1.1.2](https://github.com/palmsoftware/quick-ocp/releases/tag/v1.1.2) [CNF-30684](https://redhat.atlassian.net/browse/CNF-30684)
