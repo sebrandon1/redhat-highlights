@@ -4,6 +4,10 @@ A reverse-chronological log of significant engineering accomplishments for Decem
 
 ---
 
+## 2026-12-03: End-of-Life Linter Retired - [operator-lifecycle-manager](https://github.com/operator-framework/operator-lifecycle-manager)
+
+Retired the end-of-life golangci-lint v1 line in Operator Lifecycle Manager, restoring a supported static-analysis toolchain at 0 findings, and proved an upstream test failure was a pre-existing race rather than the change. [PR #3983](https://github.com/operator-framework/operator-lifecycle-manager/pull/3983) [CNF-30663](https://redhat.atlassian.net/browse/CNF-30663)
+
 ## 2026-12-03: Upstream TLS Validation Restored - [cluster-network-addons-operator](https://github.com/kubevirt/cluster-network-addons-operator)
 
 Restored the upstream KubeVirt networking test that verifies every network add-on endpoint is Transport Layer Security (TLS) compliant and post-quantum ready. Diagnosed a test-comparison defect triggered by newer operator status fields; all 12 continuous-integration jobs now pass, and TLS compliance operator v1.2.2 is adopted upstream. [PR #3010](https://github.com/kubevirt/cluster-network-addons-operator/pull/3010)
