@@ -4,6 +4,10 @@ A reverse-chronological log of significant engineering accomplishments for Decem
 
 ---
 
+## 2026-12-03: Fewer False CI Failures and Clearer Runner Errors - [quick-ocp](https://github.com/palmsoftware/quick-ocp)
+
+Reduced false nightly failures and made the OpenShift Local GitHub Action easier to adopt: transient mirror errors now retry with status-aware warnings, unsupported runner errors name the fix, and a 342-line README became five focused guides. Shipped v1.1.2. [PR #235](https://github.com/palmsoftware/quick-ocp/pull/235) [PR #236](https://github.com/palmsoftware/quick-ocp/pull/236) [PR #237](https://github.com/palmsoftware/quick-ocp/pull/237) [v1.1.2](https://github.com/palmsoftware/quick-ocp/releases/tag/v1.1.2) [CNF-30684](https://redhat.atlassian.net/browse/CNF-30684)
+
 ## 2026-12-03: Another Go Client Cleared for Post-Quantum - [whyfail](https://github.com/sebrandon1/whyfail)
 
 Extended the post-quantum readiness sweep to a Prow triage CLI: confirmed its Transport Layer Security (TLS) already negotiates the ML-KEM hybrid key exchange with OpenShift CI endpoints, added a regression test that fails on any silent downgrade, and shipped v0.1.1. [PR #83](https://github.com/sebrandon1/whyfail/pull/83) [v0.1.1](https://github.com/sebrandon1/whyfail/releases/tag/v0.1.1)
