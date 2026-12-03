@@ -4,6 +4,10 @@ A reverse-chronological log of significant engineering accomplishments for Decem
 
 ---
 
+## 2026-12-03: Another Go Client Cleared for Post-Quantum - [whyfail](https://github.com/sebrandon1/whyfail)
+
+Extended the post-quantum readiness sweep to a Prow triage CLI: confirmed its Transport Layer Security (TLS) already negotiates the ML-KEM hybrid key exchange with OpenShift CI endpoints, added a regression test that fails on any silent downgrade, and shipped v0.1.1. [PR #83](https://github.com/sebrandon1/whyfail/pull/83) [v0.1.1](https://github.com/sebrandon1/whyfail/releases/tag/v0.1.1)
+
 ## 2026-12-03: Post-Quantum Readiness Locked In - [go-quay](https://github.com/sebrandon1/go-quay)
 
 Hardened a Quay.io API client's encryption against future quantum computers: verified its Transport Layer Security (TLS) already negotiates post-quantum key exchange, added an automated test that fails on any silent downgrade, and shipped v1.3.2 with verified binaries and a container image. [PR #349](https://github.com/sebrandon1/go-quay/pull/349) [v1.3.2](https://github.com/sebrandon1/go-quay/releases/tag/v1.3.2) [CNF-30679](https://redhat.atlassian.net/browse/CNF-30679)
