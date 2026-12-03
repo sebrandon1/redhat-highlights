@@ -4,6 +4,10 @@ A reverse-chronological log of significant engineering accomplishments for Decem
 
 ---
 
+## 2026-12-03: Cluster Setup Hardened and Released - [quick-k8s](https://github.com/palmsoftware/quick-k8s)
+
+Released quick-k8s v1.0.14, removing cluster-setup failure points and closing CI security gaps: retried and reworked OLM installs, made checksum verification fail closed, pinned every GitHub Action to an immutable commit, and parallelized version checks. Ten PRs closed eight hardening issues across 53 files. [v1.0.14](https://github.com/palmsoftware/quick-k8s/releases/tag/v1.0.14) [CNF-30680](https://redhat.atlassian.net/browse/CNF-30680)
+
 ## 2026-12-03: End-of-Life Linter Retired - [operator-lifecycle-manager](https://github.com/operator-framework/operator-lifecycle-manager)
 
 Retired the end-of-life golangci-lint v1 line in Operator Lifecycle Manager, restoring a supported static-analysis toolchain at 0 findings, and proved an upstream test failure was a pre-existing race rather than the change. [PR #3983](https://github.com/operator-framework/operator-lifecycle-manager/pull/3983) [CNF-30663](https://redhat.atlassian.net/browse/CNF-30663)
