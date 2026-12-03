@@ -4,6 +4,10 @@ A reverse-chronological log of significant engineering accomplishments for Decem
 
 ---
 
+## 2026-12-03: Post-Quantum Readiness Locked In - [go-quay](https://github.com/sebrandon1/go-quay)
+
+Hardened a Quay.io API client's encryption against future quantum computers: verified its Transport Layer Security (TLS) already negotiates post-quantum key exchange, added an automated test that fails on any silent downgrade, and shipped v1.3.2 with verified binaries and a container image. [PR #349](https://github.com/sebrandon1/go-quay/pull/349) [v1.3.2](https://github.com/sebrandon1/go-quay/releases/tag/v1.3.2) [CNF-30679](https://redhat.atlassian.net/browse/CNF-30679)
+
 ## 2026-12-03: Cluster Setup Hardened and Released - [quick-k8s](https://github.com/palmsoftware/quick-k8s)
 
 Released quick-k8s v1.0.14, removing cluster-setup failure points and closing CI security gaps: retried and reworked OLM installs, made checksum verification fail closed, pinned every GitHub Action to an immutable commit, and parallelized version checks. Ten PRs closed eight hardening issues across 53 files. [v1.0.14](https://github.com/palmsoftware/quick-k8s/releases/tag/v1.0.14) [CNF-30680](https://redhat.atlassian.net/browse/CNF-30680)
