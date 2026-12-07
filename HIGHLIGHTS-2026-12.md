@@ -4,6 +4,10 @@ A reverse-chronological log of significant engineering accomplishments for Decem
 
 ---
 
+## 2026-12-07: Plaintext Credential Leak Eliminated - [succulent-cli](https://github.com/sebrandon1/succulent-cli)
+
+Eliminated a plaintext credential leak: `config set` rewrote every setting from the configuration library, persisting a user's SSH password to disk at world-readable permissions. It now updates only the requested key and writes mode 0600, covered by 665 passing tests. Shipped in v0.1.7. [PR #237](https://github.com/sebrandon1/succulent-cli/pull/237) [v0.1.7](https://github.com/sebrandon1/succulent-cli/releases/tag/v0.1.7)
+
 ## 2026-12-03: Setup Failures Eliminated in Documentation - [go-dci](https://github.com/sebrandon1/go-dci)
 
 Eliminated documentation drift that would have broken first-time setup: corrected the config file location and credential keys, documented the new streaming and retry APIs, and refreshed all 47 command flag listings. Shipped go-dci v1.1.4 after 13/13 checks passed. [PR #311](https://github.com/sebrandon1/go-dci/pull/311) [v1.1.4](https://github.com/sebrandon1/go-dci/releases/tag/v1.1.4)
