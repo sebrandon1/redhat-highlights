@@ -4,6 +4,10 @@ A reverse-chronological log of significant engineering accomplishments for Decem
 
 ---
 
+## 2026-12-08: Cluster Migration Blockers Removed - [ocloud-cli](https://github.com/sebrandon1/ocloud-cli)
+
+Removed known blockers to moving existing clusters onto Red Hat's O-Cloud Manager. Version 0.0.3 of its command-line tool checks configuration before it reaches the hub, reuses a retired cluster's servers, and stops losing their network settings. Unit-tested; live-lab validation is next. [PR #77](https://github.com/sebrandon1/ocloud-cli/pull/77) [PR #78](https://github.com/sebrandon1/ocloud-cli/pull/78) [v0.0.3](https://github.com/sebrandon1/ocloud-cli/releases/tag/v0.0.3)
+
 ## 2026-12-08: Lab Service Outage Cause Removed - [succulent-cli](https://github.com/sebrandon1/succulent-cli)
 
 Prevented a repeat of the lab outage where parallel cluster lookups exhausted the shared service's worker pool, adding client-wide request pacing and a capped fan-out. Shipped v0.2.0 with server-version reporting, opt-in telemetry, and a new CI suite proving the limits. [PR #244](https://github.com/sebrandon1/succulent-cli/pull/244) [v0.2.0](https://github.com/sebrandon1/succulent-cli/releases/tag/v0.2.0) [CNF-30748](https://redhat.atlassian.net/browse/CNF-30748)
