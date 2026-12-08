@@ -4,6 +4,10 @@ A reverse-chronological log of significant engineering accomplishments for Decem
 
 ---
 
+## 2026-12-08: Operator Health Blind Spot Closed - [oran-o2ims](https://github.com/openshift-kni/oran-o2ims)
+
+Closed a health-reporting blind spot in Red Hat's O-Cloud Manager: the hardware manager was the one service of seven invisible to operator status, so its failures went unreported. Inventory now reports readiness for every service and exposes the reason when it is not ready. [PR #5706](https://github.com/openshift-kni/oran-o2ims/pull/5706) [CNF-30750](https://redhat.atlassian.net/browse/CNF-30750)
+
 ## 2026-12-08: Cluster Migration Blockers Removed - [ocloud-cli](https://github.com/sebrandon1/ocloud-cli)
 
 Removed known blockers to moving existing clusters onto Red Hat's O-Cloud Manager. Version 0.0.3 of its command-line tool checks configuration before it reaches the hub, reuses a retired cluster's servers, and stops losing their network settings. Unit-tested; live-lab validation is next. [PR #77](https://github.com/sebrandon1/ocloud-cli/pull/77) [PR #78](https://github.com/sebrandon1/ocloud-cli/pull/78) [v0.0.3](https://github.com/sebrandon1/ocloud-cli/releases/tag/v0.0.3)
