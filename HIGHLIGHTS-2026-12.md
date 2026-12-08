@@ -4,6 +4,10 @@ A reverse-chronological log of significant engineering accomplishments for Decem
 
 ---
 
+## 2026-12-08: Lab Service Outage Cause Removed - [succulent-cli](https://github.com/sebrandon1/succulent-cli)
+
+Prevented a repeat of the lab outage where parallel cluster lookups exhausted the shared service's worker pool, adding client-wide request pacing and a capped fan-out. Shipped v0.2.0 with server-version reporting, opt-in telemetry, and a new CI suite proving the limits. [PR #244](https://github.com/sebrandon1/succulent-cli/pull/244) [v0.2.0](https://github.com/sebrandon1/succulent-cli/releases/tag/v0.2.0) [CNF-30748](https://redhat.atlassian.net/browse/CNF-30748)
+
 ## 2026-12-08: Control Plane Outage Risk Prevented - [cert-manager-operator](https://github.com/openshift/cert-manager-operator)
 
 Prevented a stuck control plane on bare-metal OpenShift. While reviewing docs, testing showed that uninstalling the certificate challenge proxy with the documented reboot-avoidance settings left nodes permanently degraded. The operator now detects the condition and safely holds removal, verified on a lab cluster. [PR #573](https://github.com/openshift/cert-manager-operator/pull/573) [CNF-30745](https://redhat.atlassian.net/browse/CNF-30745)
