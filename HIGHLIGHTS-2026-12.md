@@ -4,6 +4,10 @@ A reverse-chronological log of significant engineering accomplishments for Decem
 
 ---
 
+## 2026-12-08: Control Plane Outage Risk Prevented - [cert-manager-operator](https://github.com/openshift/cert-manager-operator)
+
+Prevented a stuck control plane on bare-metal OpenShift. While reviewing docs, testing showed that uninstalling the certificate challenge proxy with the documented reboot-avoidance settings left nodes permanently degraded. The operator now detects the condition and safely holds removal, verified on a lab cluster. [PR #573](https://github.com/openshift/cert-manager-operator/pull/573) [CNF-30745](https://redhat.atlassian.net/browse/CNF-30745)
+
 ## 2026-12-07: Plaintext Credential Leak Eliminated - [succulent-cli](https://github.com/sebrandon1/succulent-cli)
 
 Eliminated a plaintext credential leak: `config set` rewrote every setting from the configuration library, persisting a user's SSH password to disk at world-readable permissions. It now updates only the requested key and writes mode 0600, covered by 665 passing tests. Shipped in v0.1.7. [PR #237](https://github.com/sebrandon1/succulent-cli/pull/237) [v0.1.7](https://github.com/sebrandon1/succulent-cli/releases/tag/v0.1.7)
