@@ -4,6 +4,10 @@ A reverse-chronological log of significant engineering accomplishments for Decem
 
 ---
 
+## 2026-12-09: Org-Wide CI Breakage Fixed - [certsuite-qe](https://github.com/redhat-best-practices-for-k8s/certsuite-qe)
+
+Restored continuous integration (CI) across the best-practices organization after unpinned linter releases broke builds in 10 repositories with no code change. Corrected the flagged shell patterns and pinned shellcheck and shfmt versions so future releases cannot break CI silently. [PR #1723](https://github.com/redhat-best-practices-for-k8s/certsuite-qe/pull/1723) [PR #764](https://github.com/redhat-best-practices-for-k8s/certsuite-sample-workload/pull/764) [PR #25](https://github.com/redhat-best-practices-for-k8s/konflux-certsuite/pull/25) [PR #206](https://github.com/redhat-best-practices-for-k8s/kpi-collection-tool/pull/206) + 6 more
+
 ## 2026-12-08: Operator Health Blind Spot Closed - [oran-o2ims](https://github.com/openshift-kni/oran-o2ims)
 
 Closed a health-reporting blind spot in Red Hat's O-Cloud Manager: the hardware manager was the one service of seven invisible to operator status, so its failures went unreported. Inventory now reports readiness for every service and exposes the reason when it is not ready. [PR #5706](https://github.com/openshift-kni/oran-o2ims/pull/5706) [CNF-30750](https://redhat.atlassian.net/browse/CNF-30750)
