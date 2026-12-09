@@ -4,6 +4,10 @@ A reverse-chronological log of significant engineering accomplishments for Decem
 
 ---
 
+## 2026-12-09: Local O-RAN Test Runs Enabled - [eco-gotests](https://github.com/rh-ecosystem-edge/eco-gotests)
+
+Engineers can now run the O-RAN (Open Radio Access Network) test suite against their own lab in about 3 minutes, without depending on CI. Fixed 3 faulty tests, removed a Keycloak requirement, and automated lab setup into four commands. [PR #1857](https://github.com/rh-ecosystem-edge/eco-gotests/pull/1857) [PR #120](https://github.com/sebrandon1/ocloud-cli/pull/120) [CNF-30978](https://redhat.atlassian.net/browse/CNF-30978)
+
 ## 2026-12-09: Org-Wide CI Breakage Fixed - [certsuite-qe](https://github.com/redhat-best-practices-for-k8s/certsuite-qe)
 
 Restored continuous integration (CI) across the best-practices organization after unpinned linter releases broke builds in 10 repositories with no code change. Corrected the flagged shell patterns and pinned shellcheck and shfmt versions so future releases cannot break CI silently. [PR #1723](https://github.com/redhat-best-practices-for-k8s/certsuite-qe/pull/1723) [PR #764](https://github.com/redhat-best-practices-for-k8s/certsuite-sample-workload/pull/764) [PR #25](https://github.com/redhat-best-practices-for-k8s/konflux-certsuite/pull/25) [PR #206](https://github.com/redhat-best-practices-for-k8s/kpi-collection-tool/pull/206) + 6 more
