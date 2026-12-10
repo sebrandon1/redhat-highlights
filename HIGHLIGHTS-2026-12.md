@@ -4,6 +4,10 @@ A reverse-chronological log of significant engineering accomplishments for Decem
 
 ---
 
+## 2026-12-10: O-Cloud Manager 5.0 Unblocked - [ocloud-cli](https://github.com/sebrandon1/ocloud-cli)
+
+Unblocked adoption of Red Hat's O-Cloud Manager 5.0: fixed three defects that failed every cluster install, and replaced the missing operator install with one command, `ocloud hub install`. A full hub and spoke came up healthy on OpenShift 5.0.4. [PR #147](https://github.com/sebrandon1/ocloud-cli/pull/147) [PR #249](https://github.com/sebrandon1/succulent-cli/pull/249) [v0.0.6](https://github.com/sebrandon1/ocloud-cli/releases/tag/v0.0.6)
+
 ## 2026-12-09: Local O-RAN Test Runs Enabled - [eco-gotests](https://github.com/rh-ecosystem-edge/eco-gotests)
 
 Engineers can now run the O-RAN (Open Radio Access Network) test suite against their own lab in about 3 minutes, without depending on CI. Fixed 3 faulty tests, removed a Keycloak requirement, and automated lab setup into four commands. [PR #1857](https://github.com/rh-ecosystem-edge/eco-gotests/pull/1857) [PR #120](https://github.com/sebrandon1/ocloud-cli/pull/120) [CNF-30978](https://redhat.atlassian.net/browse/CNF-30978)
