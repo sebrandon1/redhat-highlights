@@ -4,6 +4,10 @@ A reverse-chronological log of significant engineering accomplishments for Decem
 
 ---
 
+## 2026-12-15: Security Fix Shipped to Catalogs - [tls-compliance-operator](https://github.com/sebrandon1/tls-compliance-operator)
+
+Closed a reachable vulnerability (processor exhaustion when handling web addresses) and shipped release v1.2.4 to OperatorHub.io and all four OpenShift catalog versions the same day. Also fixed the catalog metadata warnings flagged on the previous release and repaired a broken configuration doc. [PR #796](https://github.com/sebrandon1/tls-compliance-operator/pull/796) [PR #797](https://github.com/sebrandon1/tls-compliance-operator/pull/797) [v1.2.4](https://github.com/sebrandon1/tls-compliance-operator/releases/tag/v1.2.4)
+
 ## 2026-12-10: O-Cloud Manager 5.0 Unblocked - [ocloud-cli](https://github.com/sebrandon1/ocloud-cli)
 
 Unblocked adoption of Red Hat's O-Cloud Manager 5.0: fixed three defects that failed every cluster install, and replaced the missing operator install with one command, `ocloud hub install`. A full hub and spoke came up healthy on OpenShift 5.0.4. [PR #147](https://github.com/sebrandon1/ocloud-cli/pull/147) [PR #249](https://github.com/sebrandon1/succulent-cli/pull/249) [v0.0.6](https://github.com/sebrandon1/ocloud-cli/releases/tag/v0.0.6)
