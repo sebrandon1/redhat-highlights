@@ -4,6 +4,10 @@ A reverse-chronological log of significant engineering accomplishments for Decem
 
 ---
 
+## 2026-12-15: Security Gate Restored - [certsuite-qe](https://github.com/redhat-best-practices-for-k8s/certsuite-qe)
+
+Restored the weekly security scan on certsuite-qe's main branch after a newly published, reachable vulnerability in an indirect Go dependency turned it red. Bumped golang.org/x/net to a patched release and re-vendored, keeping vulnerability scanning green and dependencies free of known CVEs. [PR #1724](https://github.com/redhat-best-practices-for-k8s/certsuite-qe/pull/1724) [CNF-31203](https://redhat.atlassian.net/browse/CNF-31203)
+
 ## 2026-12-15: Weak DNS Credentials Flagged Upstream - [cert-manager](https://github.com/cert-manager/cert-manager)
 
 Reduced certificate-issuance security risk for every cert-manager user. Issuers that sign DNS (Domain Name System) updates with weak MD5/SHA1 keys now trigger an admission warning and a runtime log, steering users to SHA-256/512 without breaking existing setups. Reviewed and merged by upstream maintainers. [PR #9533](https://github.com/cert-manager/cert-manager/pull/9533) [CNF-29068](https://redhat.atlassian.net/browse/CNF-29068)
