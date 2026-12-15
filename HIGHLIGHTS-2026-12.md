@@ -4,6 +4,10 @@ A reverse-chronological log of significant engineering accomplishments for Decem
 
 ---
 
+## 2026-12-15: Weak DNS Credentials Flagged Upstream - [cert-manager](https://github.com/cert-manager/cert-manager)
+
+Reduced certificate-issuance security risk for every cert-manager user. Issuers that sign DNS (Domain Name System) updates with weak MD5/SHA1 keys now trigger an admission warning and a runtime log, steering users to SHA-256/512 without breaking existing setups. Reviewed and merged by upstream maintainers. [PR #9533](https://github.com/cert-manager/cert-manager/pull/9533) [CNF-29068](https://redhat.atlassian.net/browse/CNF-29068)
+
 ## 2026-12-15: Security Fix Shipped to Catalogs - [tls-compliance-operator](https://github.com/sebrandon1/tls-compliance-operator)
 
 Closed a reachable vulnerability (processor exhaustion when handling web addresses) and shipped release v1.2.4 to OperatorHub.io and all four OpenShift catalog versions the same day. Also fixed the catalog metadata warnings flagged on the previous release and repaired a broken configuration doc. [PR #796](https://github.com/sebrandon1/tls-compliance-operator/pull/796) [PR #797](https://github.com/sebrandon1/tls-compliance-operator/pull/797) [v1.2.4](https://github.com/sebrandon1/tls-compliance-operator/releases/tag/v1.2.4)
