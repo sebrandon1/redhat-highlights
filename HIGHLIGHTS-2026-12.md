@@ -4,6 +4,10 @@ A reverse-chronological log of significant engineering accomplishments for Decem
 
 ---
 
+## 2026-12-16: Automated Cluster CLI Smoke Testing - [ocloud-cli](https://github.com/sebrandon1/ocloud-cli)
+
+Automated cluster integration testing for the O-Cloud Manager CLI: a new `make smoke-test` drives real API-server paths on a throwaway Kubernetes-in-Docker cluster with vendor-pinned custom resource definitions, catching kubeconfig, discovery and CRUD regressions on every pull request — including fork PRs. [PR #181](https://github.com/sebrandon1/ocloud-cli/pull/181) [Issue #178](https://github.com/sebrandon1/ocloud-cli/issues/178)
+
 ## 2026-12-15: Security Gate Restored - [certsuite-qe](https://github.com/redhat-best-practices-for-k8s/certsuite-qe)
 
 Restored the weekly security scan on certsuite-qe's main branch after a newly published, reachable vulnerability in an indirect Go dependency turned it red. Bumped golang.org/x/net to a patched release and re-vendored, keeping vulnerability scanning green and dependencies free of known CVEs. [PR #1724](https://github.com/redhat-best-practices-for-k8s/certsuite-qe/pull/1724) [CNF-31203](https://redhat.atlassian.net/browse/CNF-31203)
