@@ -4,6 +4,10 @@ A reverse-chronological log of significant engineering accomplishments for Decem
 
 ---
 
+## 2026-12-17: Eliminated Nightly CI Flakes - [compliance-scripts](https://github.com/sebrandon1/compliance-scripts)
+
+Cut a 50% nightly failure rate in the OpenShift compliance regression matrix to zero by diagnosing three transient causes and adding bounded retries, then moving coverage to the supported OCP 4.22 and 5.0 releases. The first scheduled run passed all four jobs. [PR #467](https://github.com/sebrandon1/compliance-scripts/pull/467) [PR #468](https://github.com/sebrandon1/compliance-scripts/pull/468)
+
 ## 2026-12-16: Automated Cluster CLI Smoke Testing - [ocloud-cli](https://github.com/sebrandon1/ocloud-cli)
 
 Automated cluster integration testing for the O-Cloud Manager CLI: a new `make smoke-test` drives real API-server paths on a throwaway Kubernetes-in-Docker cluster with vendor-pinned custom resource definitions, catching kubeconfig, discovery and CRUD regressions on every pull request — including fork PRs. [PR #181](https://github.com/sebrandon1/ocloud-cli/pull/181) [Issue #178](https://github.com/sebrandon1/ocloud-cli/issues/178)
